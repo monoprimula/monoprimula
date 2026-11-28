@@ -5,14 +5,9 @@
 <br/>
 
 <a href="https://github.com/monoprimula?tab=repositories"><img src="https://img.shields.io/badge/🚀_Explore_My_Projects-6d28d9?style=for-the-badge&labelColor=0f0c29" /></a>
-<a href="https://www.linkedin.com/in/esra-küçük-86586323b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" /></a>
-<a href="mailto:e-kck@hotmail.com.tr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29" /></a>
+<a href="https://www.linkedin.com/in/esra-küçük-86586323b"><img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge" /></a>
+<a href="mailto:e-kck@hotmail.com.tr"><img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge" /></a>
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=monoprimula&label=Profile+Views&color=7c3aed&style=flat-square&labelColor=0f0c29" />
-<img src="https://img.shields.io/github/followers/monoprimula?label=Followers&style=flat-square&color=a78bfa&labelColor=0f0c29" />
-<img src="https://img.shields.io/github/stars/monoprimula?label=Total+Stars&style=flat-square&color=6d28d9&labelColor=0f0c29" />
-</p>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
@@ -279,7 +274,7 @@ Built during my Kızılay Technology internship: an educational matching game fo
 
 <h2 align="center">📈 Contribution Activity</h2>
 <div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=monoprimula&bg_color=0d1117&color=a78bfa&line=7c3aed&point=a78bfa&area_color=6d28d9&area=true&hide_border=true&custom_title=Esra's%20Contribution%20Graph" />
+<img width="95%" src="https://ghchart.rshah.org/7c3aed/monoprimula" alt="Esra's contribution chart" />
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
@@ -294,15 +289,6 @@ Built during my Kızılay Technology internship: an educational matching game fo
 <td align="center">AI Engineering Roles<br/>Production-Ready AI Systems<br/>Autonomous Systems<br/>Stronger Public Portfolio</td>
 </tr>
 </table>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-<h2 align="center">🏆 GitHub Trophies</h2>
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=monoprimula&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
@@ -334,8 +320,8 @@ Built during my Kızılay Technology internship: an educational matching game fo
 
 <h2 align="center">🤝 Let's Build Something Together</h2>
 <div align="center">
-<a href="https://www.linkedin.com/in/esra-küçük-86586323b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:e-kck@hotmail.com.tr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/esra-küçük-86586323b"><img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge" /></a>
+<a href="mailto:e-kck@hotmail.com.tr"><img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge" /></a>
 <a href="https://github.com/monoprimula?tab=repositories"><img src="https://img.shields.io/badge/My_Projects-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 <p><i>Open to opportunities in AI, computer vision and software development.</i></p>
